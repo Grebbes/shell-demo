@@ -3,16 +3,33 @@ body {
 }
 
 header {
-    background: lightblue;
+    background: grey;
     padding: 1rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
+.hamMenu {
+    height: 0%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    color: whitesmoke;
+    background-color: grey;
+    gap: 20px;
+    overflow: hidden;
+    transition: height 300ms;
+}
+
+.hamMenu.Active {
+    height: 100%
+}
+
 header p {
     margin: 0;
-    
 }
 
 article {
