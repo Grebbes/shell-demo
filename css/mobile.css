@@ -24,12 +24,28 @@ header {
     transition: height 300ms;
 }
 
+.ham-menu-button {
+    transition: 300ms;
+    font-size: 1.5rem;
+    position: relative;
+    right: 1px;
+}
+
+.ham-menu-button.active {
+    transition: 300ms;
+    transform: rotate(180deg);
+    font-size: 2.5rem;
+}
+
 .hamMenu.Active {
     height: 100%
 }
 
 header p {
     margin: 0;
+    font-size: 1.5rem;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: antiquewhite;
 }
 
 article {
@@ -39,3 +55,9 @@ article {
 h1 {
     padding: 0rem 1rem;
 }
+
+.hamMenu h2 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: antiquewhite;
+}
+
